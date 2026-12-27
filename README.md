@@ -8,6 +8,8 @@ Monthly river discharge and surface runoff forecasting for scientific research a
 
 Previous version: https://hydroforecast-v15.streamlit.app/ — v2.0.0 is a separate, deployment-ready project, not an update already published to that URL.
 
+The shared FPLUC-style academic header uses the developer-supplied, linked CSE@UTA logo for the developer’s PhD background and the linked UTA Civil Engineering signature for the original H2I Lab research affiliation. Both preserve their full original artwork and adapt to available column width; each opens its official department website in a new tab. See [branding assets and provenance](assets/branding/README.md). This update is display-only. When updating an existing repository, copy app.py, academic_branding.py, and the complete assets/branding directory together (and the updated tests/documentation if desired). Do not overwrite local credentials.
+
 ## What's new in v2.0
 
 - Shared TopoTool v2.1 / ClimateWise v2.0 navy-to-teal header, light theme, expanded sidebar, responsive guidance and metric cards.

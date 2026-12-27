@@ -88,14 +88,10 @@ st.markdown("""
 <div class="mobile-help" role="note">On a small screen, open the sidebar using the arrow at the top left for analysis settings.</div>
 """, unsafe_allow_html=True)
 
-# Credit the Streamlit adaptation and the original research separately.
-st.markdown(
-    "**Streamlit application**  \n"
-    f"Developed by [Mohammad Shaito, Ph.D.](https://sites.google.com/view/mohammad-shaito) · Version {APP_VERSION}\n\n"
-    "**Original research tool**  \n"
-    "Qianjin Zheng & Adnan Rajib · Hydrology and Hydroinformatics Innovation (H2I) Lab · The University of Texas at Arlington  \n"
-    f"[Original notebook]({SOURCE_NOTEBOOK}) · [H2I Lab](https://www.adnanrajib.com/)"
-)
+# Shared FPLUC-style academic branding. This call only renders the header.
+from academic_branding import render_academic_branding
+
+render_academic_branding(APP_VERSION, "Qianjin Zheng & Adnan Rajib", SOURCE_NOTEBOOK)
 
 # Consolidate the introduction and workflow in one collapsible help panel,
 # matching the companion scientific applications while reducing scrolling.
