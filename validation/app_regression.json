@@ -1,0 +1,30 @@
+{
+  "exact_equality": true,
+  "months": 120,
+  "train": 108,
+  "test": 12,
+  "forecast_order": "(1, 1, 1)",
+  "forecast_seasonal": "(0, 1, 1, 12)",
+  "final_converged": true,
+  "metrics": {
+    "MAE": 1449.3181931685958,
+    "RMSE": 2090.612106100519,
+    "NSE": 0.40919563704049566
+  },
+  "comparison": "{\"MAE\":{\"SARIMA\":1449.3181931686,\"Persistence\":2193.3847423063,\"Seasonal na\\u00efve (12 months)\":2682.9351949697},\"RMSE\":{\"SARIMA\":2090.6121061005,\"Persistence\":3090.5860560442,\"Seasonal na\\u00efve (12 months)\":3710.6635506346},\"NSE\":{\"SARIMA\":0.409195637,\"Persistence\":-0.2911552148,\"Seasonal na\\u00efve (12 months)\":-0.8612295046},\"Interval coverage (%)\":{\"SARIMA\":100.0,\"Persistence\":null,\"Seasonal na\\u00efve (12 months)\":null}}",
+  "future": "{\"index\":{\"0\":\"2025-01-01T00:00:00.000\",\"1\":\"2025-02-01T00:00:00.000\",\"2\":\"2025-03-01T00:00:00.000\",\"3\":\"2025-04-01T00:00:00.000\",\"4\":\"2025-05-01T00:00:00.000\",\"5\":\"2025-06-01T00:00:00.000\"},\"forecast\":{\"0\":1448.3772453284,\"1\":1641.2366216571,\"2\":2442.3742335036,\"3\":2669.6732260809,\"4\":4837.2166859323,\"5\":5613.5525891987},\"lower_95\":{\"0\":0.0,\"1\":0.0,\"2\":0.0,\"3\":0.0,\"4\":0.0,\"5\":0.0},\"upper_95\":{\"0\":6076.0690077453,\"1\":8611.7089594155,\"2\":10933.607681232,\"3\":12561.3760753241,\"4\":15891.6047487206,\"5\":17754.7055813467}}",
+  "matches": [
+    "observations",
+    "train",
+    "test",
+    "residuals",
+    "quality",
+    "candidate scores",
+    "held-out forecasts",
+    "future forecasts and intervals",
+    "benchmark scores",
+    "orders",
+    "convergence",
+    "metrics"
+  ]
+}

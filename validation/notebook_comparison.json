@@ -1,0 +1,61 @@
+{
+  "months": 36,
+  "units": "kg/m\u00b2/s (raw Qs_tavg flux)",
+  "notebook_candidate_count": 255,
+  "app_candidate_count": 255,
+  "notebook_best_candidate": [
+    0,
+    3,
+    0,
+    0
+  ],
+  "app_best_candidate": [
+    0,
+    3,
+    0,
+    0
+  ],
+  "notebook_final_order": [
+    0,
+    1,
+    3
+  ],
+  "app_final_order": [
+    0,
+    1,
+    3
+  ],
+  "notebook_final_seasonal": [
+    0,
+    1,
+    1,
+    4
+  ],
+  "app_final_seasonal": [
+    0,
+    1,
+    1,
+    4
+  ],
+  "notebook_refit_converged": false,
+  "app_refit_converged": false,
+  "notebook_recomputed": [
+    1.531152537346443e-05,
+    9.28841090881706e-06,
+    0.0
+  ],
+  "app_same_input": [
+    1.531152537346443e-05,
+    9.28841090881706e-06,
+    0.0
+  ],
+  "notebook_saved_output": [
+    1.5311525373464442e-05,
+    9.288410908817057e-06,
+    0.0
+  ],
+  "max_error_app_vs_reference": 0.0,
+  "max_error_reference_vs_saved": 1.3552527156068805e-20,
+  "matched_reference": true,
+  "matched_saved": true
+}

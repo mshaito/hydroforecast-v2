@@ -1,0 +1,16 @@
+.streamlit/secrets.toml
+.env
+.env.*
+*.json
+!HydroForecast_sample_USGS_metadata.json
+!validation/notebook_comparison.json
+!validation/app_regression.json
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+__MACOSX/
+
+.pytest_cache/
